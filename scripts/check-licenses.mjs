@@ -29,7 +29,7 @@ const expected = [
   ['node_modules/postcss', 'postcss', '8.5.26', 'MIT', 'LICENSE', 'postcss-8.5.26-MIT.txt'],
   ['node_modules/regex-parser', '@stackline/regex-parser', '1.0.0', 'MIT', 'LICENSE', 'regex-parser-2.3.1-MIT.txt'],
   ['node_modules/source-map', '@stackline/source-map-js', '1.0.0', 'BSD-3-Clause', 'LICENSE', 'source-map-js-1.2.1-BSD-3-Clause.txt'],
-  ['node_modules/source-map-js', 'source-map-js', '1.2.1', 'BSD-3-Clause', 'LICENSE', 'source-map-js-1.2.1-BSD-3-Clause.txt']
+  ['node_modules/source-map-js', 'source-map-js', '1.3.0', 'BSD-3-Clause', 'LICENSE', 'source-map-js-1.3.0-BSD-3-Clause.txt']
 ]
 
 for (const [location, name, version, licenseId, sourceFile, shippedFile] of expected) {

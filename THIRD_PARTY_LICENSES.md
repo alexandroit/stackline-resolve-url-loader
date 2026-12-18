@@ -20,7 +20,7 @@ license identifier, source text, and production lockfile component.
 | postcss 8.5.26 | MIT | `licenses/postcss-8.5.26-MIT.txt` |
 | @stackline/regex-parser 1.0.0 (regex-parser alias; upstream 2.3.1) | MIT | `licenses/regex-parser-2.3.1-MIT.txt` |
 | @stackline/source-map-js 1.0.0 (source-map alias; upstream 1.2.1) | BSD-3-Clause | `licenses/source-map-js-1.2.1-BSD-3-Clause.txt` |
-| source-map-js 1.2.1 (PostCSS transitive runtime) | BSD-3-Clause | `licenses/source-map-js-1.2.1-BSD-3-Clause.txt` |
+| source-map-js 1.3.0 (PostCSS transitive runtime) | BSD-3-Clause | `licenses/source-map-js-1.3.0-BSD-3-Clause.txt` |
 
 Transitive production components are inventoried from the frozen lockfile in
 the same directory. The package's own [LICENSE](LICENSE) retains the upstream

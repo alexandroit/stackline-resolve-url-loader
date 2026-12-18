@@ -143,7 +143,7 @@ try {
       ['postcss', '8.5.26', 'MIT', 'licenses/postcss-8.5.26-MIT.txt'],
       ['@stackline/regex-parser', '1.0.0', 'MIT', 'licenses/regex-parser-2.3.1-MIT.txt'],
       ['@stackline/source-map-js', '1.0.0', 'BSD-3-Clause', 'licenses/source-map-js-1.2.1-BSD-3-Clause.txt'],
-      ['source-map-js', '1.2.1', 'BSD-3-Clause', 'licenses/source-map-js-1.2.1-BSD-3-Clause.txt']
+      ['source-map-js', '1.3.0', 'BSD-3-Clause', 'licenses/source-map-js-1.3.0-BSD-3-Clause.txt']
     ].map(([name, version, license, file]) => ({ name, version, license, file })),
     notices: ['NOTICE', 'THIRD_PARTY_LICENSES.md']
   }, null, 2) + '\n')

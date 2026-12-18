@@ -18,7 +18,7 @@ known advisory, an invalid dependency tree, or a failed clean installation.
 | `postcss@8.5.26` | CSS parser and transformer | Current release; source active |
 | `nanoid@3.3.18` | PostCSS transitive runtime | Maintained source; Node 12-compatible line |
 | `picocolors@1.1.1` | PostCSS transitive runtime | Current release; source not archived |
-| `source-map-js@1.2.1` | Direct synchronous consumer through the `source-map` alias and PostCSS transitive source maps | Current release; source active; zero dependencies |
+| `source-map-js@1.3.0` | PostCSS transitive source maps (the `source-map` alias uses the patched `@stackline/source-map-js`) | Current release, fixes CVE-2026-93749 (vulnerable through 1.2.1); source active; zero dependencies |
 | `regex-parser@2.3.1` | Loader regular-expression parser | Current release; source not archived; zero dependencies |
 
 Primary evidence:

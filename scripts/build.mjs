@@ -4,6 +4,7 @@ import { createRequire } from 'node:module'
 
 const require = createRequire(import.meta.url)
 const packageJson = JSON.parse(await readFile(new URL('../package.json', import.meta.url), 'utf8'))
+const lockJson = JSON.parse(await readFile(new URL('../package-lock.json', import.meta.url), 'utf8'))
 const vendorJson = JSON.parse(await readFile(
   new URL('../lib/vendor/adjust-sourcemap-loader/package.json', import.meta.url), 'utf8'
 ))
@@ -11,7 +12,7 @@ const loader = require('..')
 const facade = await import(new URL('../index.mjs', import.meta.url))
 
 assert.equal(packageJson.name, '@stackline/resolve-url-loader')
-assert.equal(packageJson.version, '1.0.4')
+assert.equal(packageJson.version, lockJson.packages[''].version)
 assert.equal(packageJson.exports, undefined, 'deep entries must not be encapsulated by an exports map')
 assert.equal(vendorJson.name, 'adjust-sourcemap-loader')
 assert.equal(vendorJson.version, '4.0.0')

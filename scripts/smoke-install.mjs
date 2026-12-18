@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
 const npm = process.platform === 'win32' ? 'npm.cmd' : 'npm'
+const packageJson = JSON.parse(await readFile(path.join(root, 'package.json'), 'utf8'))
 const temporary = await mkdtemp(path.join(os.tmpdir(), 'stackline-resolve-url-smoke-'))
 const consumer = path.join(temporary, 'consumer')
 
@@ -64,7 +65,7 @@ assert.deepEqual(Object.keys(scoped), Object.keys(legacy))
 assert.equal(scoped.defaultJoin, scopedJoin.defaultJoin)
 assert.equal(typeof legacyValue, 'function')
 assert.equal(typeof vendorProcess, 'function')
-assert.equal(require('@stackline/resolve-url-loader/package.json').version, '1.0.4')
+assert.equal(require('@stackline/resolve-url-loader/package.json').version, '${packageJson.version}')
 console.log('packed scoped, historical-key, and deep CommonJS entries passed')
 `)
   await writeFile(path.join(consumer, 'module.mjs'), `

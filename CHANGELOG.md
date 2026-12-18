@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.7 - 2026-12-18
+
+- The verified production dependency closure now resolves PostCSS's `source-map-js` to 1.3.0, which fixes CVE-2026-93749 (event-loop denial of service through indexed source-map section offsets, vulnerable through 1.2.1). Applications with an existing lockfile should refresh `source-map-js` to 1.2.2 or later; the `source-map` alias keeps the already patched `@stackline/source-map-js` 1.0.0.
+- Development dependencies moved to fixed releases: `cross-spawn` 7.1.2 (CVE-2026-137197, CVE-2026-137198), `glob` 14.0.9 (CVE-2026-137196), `minimatch` 11.0.18 (CVE-2026-140006), `terser` 5.51.4 (CVE-2026-140012).
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 0 vulnerabilities (previously 12).
+
 ## 1.0.4 - 2026-09-28
 
 - Update development-only fast-uri to 3.1.8 for GHSA-qw65-cvwx-89v3 and GHSA-58mr-gqgx-xq4g; production audit remains clean.
